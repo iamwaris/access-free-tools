@@ -1,0 +1,5 @@
+build/
+test/work/
+*.laccdb
+node_modules/
+dist/

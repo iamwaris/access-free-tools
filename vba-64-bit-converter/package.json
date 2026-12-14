@@ -1,0 +1,1 @@
+{"name":"vba-64-bit-converter","version":"1.0.1","private":true,"type":"module","scripts":{"test":"node test/run.mjs && node test/roundtrip.mjs"}}
